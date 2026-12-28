@@ -1,6 +1,6 @@
 <!-- 🔥 Animated Typing Header -->
 <h1 align="center">
-  🚀 Pixalbotics
+<img src="https://www.pixalbotic.com/_next/image?url=%2Fimag…ogo%2Fpixalbotics-logo-transparent.png&w=384&q=75" />
 </h1>
 
 <h3 align="center">
